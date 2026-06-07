@@ -1,0 +1,12 @@
+# ログフォルダの中身を除外（フォルダ自体は残す設定）
+logs/*
+!.gitkeep
+
+# Nginxの自己署名証明書と秘密鍵を除外（超重要）
+nginx/server.crt
+nginx/server.key
+
+# Pythonの一時キャッシュファイルを除外
+__pycache__/
+*.pyc
+.pytest_cache/
