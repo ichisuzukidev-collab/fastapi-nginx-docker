@@ -71,3 +71,13 @@ docker compose logs -f
 5. コンテナの停止
 Bash
 docker compose down
+
+
+作成した証明書を指定して安全に通信する
+① ルートパス (GET /) へのリクエスト
+Bash
+curl --cacert nginx/server.crt https://localhost/
+
+② ZIPファイルを添付する (POST /upload-zip) リクエスト
+Bash
+curl --cacert nginx/server.crt -X POST https://localhost/upload-zip -F "file=@/path/to/your/file.zip"
